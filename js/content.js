@@ -18,34 +18,36 @@ const CONTENT = {
 
   /* ---------- 1. HERO ---------- */
   hero: {
-    name: "Your Name",
-    title: "Your professional title.",
+    name: "Aira Joy Dela Cruz",   // full name: browser tab
+    greetingName: "Aira!",        // shown after "Hi, I'm"
+    title: "Aspiring UI/UX Designer.",
     description:
-      "A short description goes here. Use one or two sentences to say what you do and what you enjoy.",
+      "I enjoy creating clean, intuitive, and user-friendly designs that make digital experiences simple and enjoyable. I'm passionate about turning ideas into meaningful designs through wireframing, prototyping, and thoughtful user experiences.",
 
     // Small stack of photos beside your name. Visitors can flip through them.
     // Square pictures look best. Use 3 to 5.
     photos: [
-      "images/photo-1.svg",
-      "images/photo-2.svg",
-      "images/photo-3.svg",
-      "images/photo-4.svg",
+      "images/photo-1.jpg",
+      "images/photo-2.jpg",
+      "images/photo-3.jpg",
+      "images/photo-4.jpg",
+      "images/photo-5.jpg",
     ],
   },
 
   /* ---------- HANGING ID BADGE (your profile picture) ---------- */
   badge: {
-    photo: "images/profile.svg",
+    photo: "images/profile.jpg",
     greeting: "Hello!",
-    name: "I'm Your Name",
-    strapText: "your name",
+    name: "I'm Aira",
+    strapText: "aira dela cruz",
   },
 
   /* ---------- 2. ABOUT ME ---------- */
   about: {
     paragraphs: [
-      "Your personal introduction goes here. Write two or three sentences about **who you are**, **what you are studying**, and **where you want to go next**.",
-      "Your background and interests go here. Mention **how you got started**, **what you like working on**, and what you do outside of school.",
+      "I'm a **fourth-year Bachelor of Science in Information Technology student** with an interest in **UI/UX design and web development**. I enjoy exploring how design and technology work together to create digital experiences that are simple, useful, and user-friendly.",
+      "My interest in UI/UX design grew through working on academic projects, where I discovered my passion for designing interfaces, creating wireframes, and building prototypes using **Figma**. I'm continuously learning and improving my skills, with the goal of **becoming a UI/UX Designer** who creates meaningful and enjoyable digital experiences.",
     ],
     // Optional extra picture. Leave as "" to hide it.
     photo: "",
@@ -76,18 +78,18 @@ const CONTENT = {
   /* ---------- EDUCATION ---------- */
   education: [
     {
-      logo: "images/logo.svg",
-      place: "College or university",
-      role: "Degree or program",
-      date: "Start – End",
+      logo: "images/logo-pup.png",
+      place: "Polytechnic University of the Philippines - Santa Maria Campus",
+      role: "Bachelor of Science in Information Technology",
+      date: "2023 – Present",
       details:
         "Add your specialization, relevant subjects, awards, or organizations here.",
     },
     {
-      logo: "images/logo.svg",
-      place: "Senior high school",
-      role: "Strand or track",
-      date: "Start – End",
+      logo: "images/logo-shekinah.png",
+      place: "Grace of Shekinah School",
+      role: "STEM",
+      date: "2022 – 2023",
       details:
         "Add your specialization, relevant subjects, awards, or organizations here.",
     },
@@ -97,11 +99,11 @@ const CONTENT = {
   skills: [
     {
       group: "Technical skills",
-      items: ["Skill one", "Skill two", "Skill three", "Skill four", "Skill five", "Skill six", "Skill seven", "Skill eight"],
+      items: ["UI/UX Design", "Wireframing", "Prototyping", "User Interface Design", "User-Centered Design", "Layout Design", "Basic Front-End Development", "Software Testing"],
     },
     {
       group: "Tools and technologies",
-      items: ["Tool one", "Tool two", "Tool three", "Tool four", "Tool five", "Tool six"],
+      items: ["Figma", "Visual Studio Code", "HTML", "CSS", "PHP", "React"],
     },
   ],
 
@@ -196,15 +198,15 @@ const CONTENT = {
 
   /* ---------- 6. CONTACT ----------
      "icon" can be: github, linkedin, instagram, facebook, globe.
-     Until you add your own profile addresses, the links open each
-     site's home page. Delete any account you do not use. */
+     Delete any account you do not want to show. */
   contact: {
     heading: "Get in touch",
-    email: "your.email@example.com",
+    email: "airajoydelacruz10@gmail.com",
     socials: [
-      { icon: "linkedin", name: "LinkedIn", username: "your-username", url: "https://www.linkedin.com/" },
-      { icon: "github", name: "GitHub", username: "your-username", url: "https://github.com/" },
-      { icon: "instagram", name: "Instagram", username: "your-username", url: "https://www.instagram.com/" },
+      { icon: "linkedin", name: "LinkedIn", username: "aira-joy-dela-cruz", url: "https://www.linkedin.com/in/aira-joy-dela-cruz-a1053340b/" },
+      { icon: "github", name: "GitHub", username: "airajoydelacruz10-creator", url: "https://github.com/airajoydelacruz10-creator" },
+      { icon: "instagram", name: "Instagram", username: "airadlcrzz", url: "https://www.instagram.com/airadlcrzz/" },
+      { icon: "facebook", name: "Facebook", username: "airajoyldlcrz", url: "https://www.facebook.com/airajoyldlcrz" },
     ],
   },
 };

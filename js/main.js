@@ -27,7 +27,7 @@
   const { hero, badge, about, contact, projects } = CONTENT;
   document.title = `${hero.name} | Portfolio`;
   document.querySelector('meta[name="description"]').content = `${hero.title} ${hero.description}`;
-  $("name").textContent = hero.name;
+  $("name").textContent = hero.greetingName || hero.name;
   $("role").textContent = hero.title;
   $("description").textContent = hero.description;
 
@@ -35,7 +35,7 @@
   $("badge-photo").alt = `Portrait of ${hero.name}`;
   $("badge-hello").textContent = badge.greeting;
   $("badge-name").textContent = badge.name;
-  $("badge-back").textContent = hero.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 3);
+  $("badge-back").textContent = hero.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 4);
   $("strap-text").textContent = `${badge.strapText}\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0`.repeat(14);
 
   $("about-body").innerHTML =

@@ -69,8 +69,8 @@ h1 { font-size: clamp(38px, 5.2vw, 46px); line-height: 1.08; font-weight: 700; l
 .rows { margin-top: 10px; }
 .row-button { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 16px; align-items: center; width: 100%; padding: 8px 0; text-align: left; }
 .row-button img { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); object-fit: cover; background: #fff; }
-.row-place { display: flex; align-items: center; gap: 5px; font-weight: 600; font-size: 15.500px; line-height: 1.4; }
-.row-place .icon { width: 15px; height: 15px; stroke-width: 2.6; opacity: .35; transition: opacity .2s, transform .3s var(--ease); }
+.row-place { display: block; text-wrap: balance; font-weight: 600; font-size: 15.500px; line-height: 1.4; }
+.row-place .icon { width: 15px; height: 15px; margin-left: 5px; vertical-align: -2px; stroke-width: 2.6; opacity: .35; transition: opacity .2s, transform .3s var(--ease); }
 .row-button:hover .icon { opacity: 1; transform: translateX(3px); }
 .row-button[aria-expanded="true"] .icon { opacity: 1; transform: rotate(90deg); }
 .row-role { display: block; font-size: 14px; line-height: 1.45; color: var(--muted); }

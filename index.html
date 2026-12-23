@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Text and pictures come from js/content.js. Edit that file, not this one. -->
+  <a class="skip" href="#about">Skip to content</a>
+
+  <div class="page" id="home">
+    <!-- Hanging ID badge with the profile picture -->
+    <div class="lanyard" id="lanyard">
+      <svg class="strap" aria-hidden="true">
+        <path id="strap-path"></path>
+        <text dy=".34em"><textPath href="#strap-path" id="strap-text"></textPath></text>
+      </svg>
+      <div class="badge" id="badge">
+        <svg class="clip" viewBox="0 0 40 58" aria-hidden="true">
+          <rect x="11" y="0" width="18" height="9" rx="2" fill="#0a0a0a"/>
+          <rect x="7.5" y="7.5" width="25" height="11" rx="5.5" fill="none" stroke="#0a0a0a" stroke-width="3.4"/>
+          <rect x="16.5" y="17" width="7" height="9" rx="2" fill="#0a0a0a"/>
+          <path d="M20 26c-7 5-8.500 13-5 20 2.500 5.500 9.500 6 11 .5 1-4-1.500-7-4.500-6.500M20 26c4.500 3 6 8 5 13" fill="none" stroke="#0a0a0a" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <div class="badge-card" id="badge-card">
+          <div class="badge-face">
+            <img id="badge-photo" alt="" draggable="false">
+            <p class="badge-hello" id="badge-hello"></p>
+            <p class="badge-name" id="badge-name"></p>
+          </div>
+          <div class="badge-face badge-back" aria-hidden="true"><span id="badge-back"></span></div>
+          <div class="badge-shade" id="badge-shade"></div>
+        </div>
+      </div>
+    </div>
+
+    <main class="column">
+      <header class="hero">
+        <div class="hero-text">
+          <h1 data-reveal>Hi, I’m <span id="name"></span> <span class="wave" aria-hidden="true">👋</span></h1>
+          <p class="lead" data-reveal><strong id="role"></strong> <span id="description"></span></p>
+          <div class="actions" data-reveal>
+            <a class="button" href="#projects">View My Work</a>
+            <a class="button button-light" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="stack-wrap" data-reveal>
+          <button class="stack" id="stack" type="button" aria-label="Show next photo"></button>
+        </div>
+      </header>
+
+      <section id="about" data-section>
+        <h2 data-reveal>About</h2>
+        <div class="about" id="about-body" data-reveal></div>
+      </section>
+
+      <section id="experience" data-section>
+        <h2 data-reveal>Experience</h2>
+        <div class="rows" id="experience-rows"></div>
+        <h2 class="second" data-reveal>Education</h2>
+        <div class="rows" id="education-rows"></div>
+      </section>
+
+      <section id="skills" data-section>
+        <h2 data-reveal>Skills</h2>
+        <div class="skills" id="skills-body"></div>
+      </section>
+
+      <section id="projects" class="feature" data-section>
+        <div class="feature-head">
+          <p class="label" data-reveal>My Projects</p>
+          <h2 data-reveal id="projects-heading"></h2>
+          <p data-reveal id="projects-intro"></p>
+        </div>
+        <div class="tabs" id="tabs" role="tablist" aria-label="Project type" data-reveal></div>
+        <div class="cards" id="cards" role="tabpanel" tabindex="-1"></div>
+      </section>
+
+      <section id="contact" class="feature" data-section>
+        <div class="feature-head">
+          <p class="label" data-reveal>Contact</p>
+          <h2 data-reveal id="contact-heading"></h2>
+          <p data-reveal>Want to chat? <a id="contact-email-link">Send me an email</a> or message me on any of the accounts below.</p>
+        </div>
+        <ul class="contacts" id="contacts"></ul>
+      </section>
+    </main>
+
+    <noscript><p class="column">Please turn on JavaScript to view this portfolio.</p></noscript>
+  </div>
+
+  <div class="fade" aria-hidden="true"></div>
+  <nav class="dock" id="dock" aria-label="Main"></nav>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close project details"></button>
+    <div class="modal-scroll" id="modal-body"></div>
+  </dialog>
+
+  <script src="js/content.js"></script>
+  <script src="js/lanyard.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
